@@ -1,0 +1,17 @@
+{
+  "name": "aleg-printer-agent",
+  "version": "1.1.0",
+  "description": "Aleg Network Printer Bridge - kafedeki yazıcıya Supabase'den gelen job'ları iletir",
+  "main": "agent.js",
+  "scripts": {
+    "start": "node agent.js",
+    "setup": "node setup.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.0",
+    "dotenv": "^16.4.0",
+    "sharp": "^0.33.5"
+  },
+  "author": "Aleg",
+  "license": "UNLICENSED"
+}
